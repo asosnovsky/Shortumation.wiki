@@ -20,12 +20,7 @@ Anything not documented below is subject to be deprecated in the near future.
 │   └── yarn.lock
 ├── docker # contains docker related scripts
 ├── example 
-├── notes # contains development notes (to be deprecated)
-├── sample_config # example config to run this locally
-├── docker-compose.build.yaml # minimal docker-compose requirement to build the project locally
-├── docker-compose.test.yaml # minimal docker-compose requirement to test the project locally
 ├── Dockerfile # base image for the addon
-└── Makefile # helper commands for building/running the project locally
 ```
 
 ## Prequesites
@@ -49,17 +44,4 @@ I would suggest opening the project from the `./api` folder rather than the root
 
 ## Frontend 
 
-The frontend is created using [`create-react-app`](https://create-react-app.dev/docs/getting-started/) we use the following:
-
-- [React](https://reactjs.org/) as the overall framework
-- [Typescript](https://www.typescriptlang.org/) as the language
-- [React-Flow](https://reactflow.dev/) for graphing the automations
-- [MUI](https://mui.com/) for most base components
-- [Storybook](https://storybook.js.org/) for prototyping components
-- [Yarn](https://yarnpkg.com/) as the package manager
-
-### Setup Local Development
-
-While in the `./webapp` folder run the following `yarn` to get set up. Next run `yarn storybook` to spin up the prototyping dashboards and get coding or run `yarn start` to host the actual UI locally. 
-
-Please note that in this mode the websocket will not work unless you run the backend locally using `cd ../api && make run-local`. 
+[See frontend readme](https://github.com/asosnovsky/Shortumation/blob/main/webapp/README.md). 
