@@ -48,19 +48,11 @@ shortumation:
 
 If you are using HA Core simply replace `ha_config` above to the location of the `/config` folder in your host system (i.e. `/home/myuser/.homeassistant/config:/config` ).
 
-## Step 3 - Adding a Long-lived token (optional)
-
-While this step is not required, it is really encouraged, as without it Shortumation cannot do the following:
-
-- Reload automations after editing
-- Populate autocomplete fields (this includes a lot)
-- Manually trigger automation via the UI (WIP)
-- Get a trace of automation's history (WIP)
+## Step 3 - Adding a Long-lived token
 
 In HA, go to an admin users profile by login as them and selecting their profile:
 
 ![image](https://user-images.githubusercontent.com/7451445/180313576-6efb5acc-b94c-4e4e-84b8-6669734b4b43.png)
-
 
 Then scroll all the way to the bottom where you see "Long Lived Access Token"
 
