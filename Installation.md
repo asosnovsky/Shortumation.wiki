@@ -96,7 +96,7 @@ shortumation:
 
 ## Step 5 - Open the browser and start coding :D
 
-Go to [http://localhost:8000](http://localhost:8000) (or whatever port you set in step 4) and enjoy! 
+Go to [http://localhost:8000/web](http://localhost:8000/web) (or whatever port you set in step 4) and enjoy! 
 
 
 
